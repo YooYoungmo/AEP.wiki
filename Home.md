@@ -1,3 +1,8 @@
+# Refactoring TO-DO
+- [ ] app-config.json 파일 로드시 InputStream -> String 으로 변환
+- [ ] JSONObject 객체를 직접 참조하지 말고 Native Java Collection 형태로 사용
+- [ ] app.env.profile.active 설정하지 않았을 경우 예외 처리
+
 # 구현 제약사항
 * JSON-lib 2.3 사용(http://json-lib.sourceforge.net/usage.html)
 
