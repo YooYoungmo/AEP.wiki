@@ -1,6 +1,6 @@
 # Refactoring TO-DO
-- [ ] app-config.json 파일 로드시 InputStream -> String 으로 변환
-- [ ] JSONObject 객체를 직접 참조하지 말고 Native Java Collection 형태로 사용
+- [X] app-config.json 파일 로드시 InputStream -> String 으로 변환
+- [X] JSONObject 객체를 직접 참조하지 말고 Native Java Collection 형태로 사용
 ```java
 String jsonString = "{"+
                 "  \"profile\": {"+
