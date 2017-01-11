@@ -1,13 +1,22 @@
 # Refactoring TO-DO
 - [ ] app.env.profile.active 설정하지 않았을 경우 예외 처리
-- [ ] [CleanCode](http://www.yes24.com/24/goods/11681152?scode=032&OzSrank=1)의 '_함수는 한 가지만 해야 한다_' 지키기 
+- [ ] [CleanCode](http://www.yes24.com/24/goods/11681152?scode=032&OzSrank=1)의 '_함수는 한 가지만 해야 한다_' '_코드로 의도를 표현하라!_' 지키기 
 ```java
-String appEnvProfileActive = System.getProperty(SYSTEM_PROPERTY_APP_ENV_PROFILE_ACTIVE);
-Map<String, String> targetMap = configMap.get(CONFIG_PROFILE_ELEMENT).get(appEnvProfileActive).get(id);
-Map<String, String> resultMap = new HashMap<String, String>();
-Set<Map.Entry<String, String>> set = targetMap.entrySet();
-for(Map.Entry<String, String> o : set) {
-    resultMap.put(o.getKey(), o.getValue());
+public class AppConfig {
+	...
+	...
+    public static Map<String, String> get(String id) throws IOException {
+    	...
+    	...
+        String appEnvProfileActive = System.getProperty(SYSTEM_PROPERTY_APP_ENV_PROFILE_ACTIVE);
+        Map<String, String> targetMap = configMap.get(CONFIG_PROFILE_ELEMENT).get(appEnvProfileActive).get(id);
+        Map<String, String> resultMap = new HashMap<String, String>();
+        Set<Map.Entry<String, String>> set = targetMap.entrySet();
+        for(Map.Entry<String, String> o : set) {
+            resultMap.put(o.getKey(), o.getValue());
+        }
+        return resultMap;
+    }
 }
 ```
 - [ ] Disk IO 를 줄이기 위해 Config 파일 로드 시 [Singleton Pattern](https://en.wikipedia.org/wiki/Singleton_pattern) 적용 하기
