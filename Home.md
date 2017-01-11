@@ -1,5 +1,5 @@
 # Refactoring TO-DO
-- [ ] app.env.profile.active 설정하지 않았을 경우 예외 처리
+- [X] app.env.profile.active 설정하지 않았을 경우 예외 처리
 - [ ] [CleanCode](http://www.yes24.com/24/goods/11681152?scode=032&OzSrank=1)의 '_함수는 한 가지만 해야 한다_' '_코드로 의도를 표현하라!_' 지키기 
 ```java
 public class AppConfig {
