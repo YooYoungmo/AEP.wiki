@@ -20,7 +20,7 @@ public class AppConfig {
 }
 ```
 - [ ] Disk IO 를 줄이기 위해 Config 파일 로드 시 [Singleton Pattern](https://en.wikipedia.org/wiki/Singleton_pattern) 적용 하기
-
+- [ ] 정적 분석 도구(FindBugs, PMD, Checkstyle) 적용 하기
 - [X] app-config.json 파일 로드시 InputStream -> String 으로 변환
 - [X] JSONObject 객체를 직접 참조하지 말고 Native Java Collection 형태로 사용
 ```java
