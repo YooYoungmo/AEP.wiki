@@ -1,4 +1,5 @@
 # 구현 제약사항
+* Java Runtime Environment 1.5.0.16 지원
 * JSON-lib 2.3 사용(http://json-lib.sourceforge.net/usage.html)
 
 # 참고 자료
