@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/249969/why-are-tdd-spikes-called-spikes
