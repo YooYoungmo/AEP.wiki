@@ -29,6 +29,7 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
 - library의 버전을 fix 하는 방식
 
 ```xml
+<!-- pom.xml -->
 <?xml version="1.0" encoding="UTF-8"?>
 <project>
     <dependencies>
