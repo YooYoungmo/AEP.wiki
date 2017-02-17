@@ -24,9 +24,9 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
 ```
 
 ## 의존성 충돌 관리
-참조된 라이브러리의 내부 라이브러리의 버전 출동시 두가지 방식으로 관리 가능
-- 특정 라이브러리의 의존성 제거
-- lib의 버전을 fix 하는 방식
+참조된 library의 내부 library의 버전 출동시 두가지 방식으로 관리 가능
+- 특정 library의 의존성 제거
+- library의 버전을 fix 하는 방식
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -36,18 +36,16 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
             <groupId>net.sourceforge.htmlunit</groupId>
             <artifactId>htmlunit</artifactId>
             <version>2.24</version>
+            <!-- 특정 library의 의존성 제거 -->
             <exclusions>
                 <exclusion>
                     <groupId>commons-logging</groupId>
                     <artifactId>commons-logging</artifactId>
                 </exclusion>
-                <exclusion>
-                    <groupId>commons-lang</groupId>
-                    <artifactId>commons-lang</artifactId>
-                </exclusion>
             </exclusions>
         </dependency>
     </dependencies>
+    <!-- library의 버전을 fix 하는 방식 -->
     <dependencyManagement>
         <dependencies>
             <dependency>
