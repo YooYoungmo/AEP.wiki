@@ -61,7 +61,7 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
 
 ## 플러그인
 ###[Maven Surefire Plugin](http://maven.apache.org/components/surefire/maven-surefire-plugin/)  
-build lifeCycle의 test단계에 사용되며  
+build lifeCycle의 test단계에 사용되며 - unit test 수행 
 configuration에 IntegrationTest의 패턴을 excludes 지정하여 테스트 수행시 제외하고 있다.
 
 ```xml
@@ -81,3 +81,11 @@ configuration에 IntegrationTest의 패턴을 excludes 지정하여 테스트 �
             </plugin>
      ...
 ```
+
+### [Maven Failsafe Plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
+integration test를 수행합니다. integration test를 위한 4단계의 Maven lifecycle로 이루어져 있습니다.
+
+* pre-integration-test
+* integration-test
+* post-integration-test
+* verify
