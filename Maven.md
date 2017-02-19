@@ -58,3 +58,26 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
     </dependencyManagement>
 </project>
 ```
+
+## 플러그인
+###[Maven Surefire Plugin](http://maven.apache.org/components/surefire/maven-surefire-plugin/)  
+build lifeCycle의 test단계에 사용되며  
+configuration에 IntegrationTest의 패턴을 excludes 지정하여 테스트 수행시 제외하고 있다.
+
+```xml
+<!-- pom.xml -->
+<project>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>2.19.1</version>
+                <configuration>
+                    <excludes>
+                        <exclude>**/*IntegrationTest*</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+     ...
+```
