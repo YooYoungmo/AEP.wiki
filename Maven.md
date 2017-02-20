@@ -10,17 +10,34 @@ pom.xml 파일 보조 클릭 후-> maven -> show Effective POM 로 확인 가능
 
 ```xml
 <!-- pom.xml -->
-<repositories>
-    <repository>
-        <snapshots>
-            <enabled>false</enabled>
-        </snapshots>
-        <id>central</id>
-        <name>Central Repository</name>
-        <url>http://repo.maven.apache.org/maven2</url>
-    </repository>
-</repositories>
+<project>
+<?xml version="1.0" encoding="UTF-8"?>
+    ...
+    <repositories>
+        <repository>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+            <id>central</id>
+            <name>Central Repository</name>
+            <url>http://repo.maven.apache.org/maven2</url>
+        </repository>
+    </repositories>
 
+    <pluginRepositories>
+        <pluginRepository>
+            <releases>
+                <updatePolicy>never</updatePolicy>
+            </releases>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+            <id>central</id>
+            <name>Central Repository</name>
+            <url>http://repo.maven.apache.org/maven2</url>
+        </pluginRepository>
+    </pluginRepositories>
+</project>
 ```
 
 ## 의존성 충돌 관리
