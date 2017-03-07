@@ -106,3 +106,47 @@ integration test를 수행합니다. integration test를 위한 4단계의 Maven
 * integration-test
 * post-integration-test
 * verify
+
+```xml
+<project>
+     <build>
+         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <version>2.19.1</version>
+                <configuration>
+                    <includes>
+                        <include>**/*IntegrationTest*</include>
+                    </includes>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>integration-test</goal>
+                            <goal>verify</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            ...
+```
+
+### [Maven Compiler Plugin](https://maven.apache.org/plugins/maven-compiler-plugin/)
+소스 컴파일을 하는데 사용됩니다. (본 프로젝트에서 maven으로 실행시 jdk와 독립적으로 컴파일러의 버전을 지정해주는데 사용.)
+
+```xml
+<project>
+     <build>
+         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.1</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+            </plugin>
+            ...
+```
