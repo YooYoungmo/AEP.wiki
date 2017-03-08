@@ -24,7 +24,12 @@ activeProfile로 지정된 configValue에 유저가 요청한 key가 없는 경�
     "stage" : {
       "dev": {
         "myKey": {
-          "url": "http://aep.com",
+          "url": "http://dev.aep.com",
+        }
+      }
+      , "prod": {
+        "myKey": {
+          "url": "http://prod.aep.com",
         }
       }
     }
