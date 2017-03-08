@@ -15,18 +15,18 @@ activeProfile로 지정된 configValue에 유저가 요청한 key가 없는 경�
 ```xml
 /* configValue 예) myKey */
 {
-  "profile": {
+  "default" : {
+    ,"myKey": {
+      "url": "http://aep.com",
+    }
+  }
+  , "profile": {
     "stage" : {
       "dev": {
         "myKey": {
           "url": "http://aep.com",
         }
       }
-    }
-  }
-  "default" : {
-    ,"myKey": {
-      "url": "http://aep.com",
     }
   }
 }
